@@ -12,6 +12,7 @@
 | [1539-kth-missing-positive-number](https://github.com/akash7267/90-days-DSA-Challange/tree/master/1539-kth-missing-positive-number) |
 | [0217-contains-duplicate](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0217-contains-duplicate) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0189-rotate-array](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0189-rotate-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -27,6 +28,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0189-rotate-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -39,4 +41,8 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0852-peak-index-in-a-mountain-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
