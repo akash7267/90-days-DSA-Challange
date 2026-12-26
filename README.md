@@ -13,6 +13,7 @@
 | [0217-contains-duplicate](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0217-contains-duplicate) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0189-rotate-array](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0189-rotate-array) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/akash7267/90-days-DSA-Challange/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Binary Search
 |  |
 | ------- |
