@@ -5,9 +5,9 @@ public:
         string temp ="";
 
     for(int i = 0; i < s.length(); i++){
-        int c = s[i];
-        if(c >= 'a' && c <='z' || c>='A' && c<='Z'|| c >='0' && c <= '9'){
-            temp.push_back(c);
+        // int c = s[i];
+        if( s[i]>= 'a' && s[i] <='z' || s[i]>='A' && s[i]<='Z'|| s[i] >='0' && s[i] <= '9'){
+            temp.push_back(s[i]);
         }
     }
 
