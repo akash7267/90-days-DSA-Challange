@@ -46,4 +46,9 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0189-rotate-array) |
+| [0125-valid-palindrome](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0125-valid-palindrome) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/akash7267/90-days-DSA-Challange/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
